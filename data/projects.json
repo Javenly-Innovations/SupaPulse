@@ -1,0 +1,48 @@
+[
+  {
+    "id": "demo-supabase-ref",
+    "name": "Sample Production DB",
+    "supabaseUrl": "https://lsgvw3e66ycqszfc3t4yzz.supabase.co",
+    "projectRef": "lsgvw3e66ycqszfc3t4yzz",
+    "endpoint": "/auth/v1/health",
+    "intervalHours": 24,
+    "createdAt": "2026-12-05T11:15:33.880Z",
+    "lastPingAt": "2026-12-06T19:15:33.881Z",
+    "lastStatus": 200,
+    "lastLatencyMs": 142,
+    "lastSuccess": true,
+    "lastMessage": "Active & healthy (HTTP 200 OK). Ping registered successfully with 142ms latency.",
+    "nextPingDue": "2026-12-07T19:15:33.881Z",
+    "active": true,
+    "pingCount": 14,
+    "history": [
+      {
+        "id": "log-1",
+        "timestamp": "2026-12-06T19:15:33.881Z",
+        "status": 200,
+        "latencyMs": 142,
+        "success": true,
+        "endpoint": "/auth/v1/health",
+        "message": "Active & healthy (HTTP 200 OK). Ping registered successfully with 142ms latency."
+      },
+      {
+        "id": "log-2",
+        "timestamp": "2026-12-05T19:15:33.881Z",
+        "status": 200,
+        "latencyMs": 168,
+        "success": true,
+        "endpoint": "/auth/v1/health",
+        "message": "Active & healthy (HTTP 200 OK)."
+      },
+      {
+        "id": "log-3",
+        "timestamp": "2026-12-04T19:15:33.881Z",
+        "status": 200,
+        "latencyMs": 155,
+        "success": true,
+        "endpoint": "/auth/v1/health",
+        "message": "Active & healthy (HTTP 200 OK)."
+      }
+    ]
+  }
+]
